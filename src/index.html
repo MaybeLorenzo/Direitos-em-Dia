@@ -20,8 +20,8 @@
             <h1>Conscientização e Acesso À cidadânia</h1>
             <p>Aprenda sobre os seus direitos fundamentais de maneira clara e simples.</p>
             <div class="search-box">
-                <input type="text" id="pesquisa" placeholder="O que você está buscando?">
-                <button>Pesquisar</button>
+                <input type="text" id="pesquisa" placeholder="O que você está buscando?" aria-label="Pesquisar direitos">
+                <button type="button" id="botao-busca">Pesquisar</button>
             </div>
         </section>
     </main>
@@ -29,44 +29,47 @@
         <div class="max-w-5xl mx-auto py-14 px-4 text-center">
             <h2 class="text-2xl font-bold text-azul-escuro">Conheça seus Direitos</h2>
         </div>
-        <div class="grid-cards py-6">
-            <div class="card">
+        <div id="lista-direitos" class="grid-cards py-6">
+            <div class="card" id="card-direito" data-tags="trabalho trabalhista salario ferias fgts clt emprego demissao">
                 <h3>Direitos Trabalhistas</h3>
                 <p>Saiba sobre a carteira assinada, férias, rescisão e sobre o FGTS.</p>
                 <a href="guia-trabalhador.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card">
+            <div class="card" id="card-direito" data-tags="consumidor procon compra defeito garantia troca cobranca">
                 <h3>Direitos do Consumidor</h3>
                 <p>Aprenda sobre garantias de compras na internet, trocas de produto, prazos da garantia e sobre o Procon.</p>
                 <a href="guia-consumidor.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card">
+            <div class="card" id="card-direito" data-tags="saude sus medico remedio exame plano ans hospital">
                 <h3>Direito À Saúde</h3>
                 <p>Aprenda sobre o SUS, a como conseguir medicamentos gratuitos e também internações.</p>
                 <a href="guia-saude.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card">
+            <div class="card" id="card-direito" data-tags="mulher maria da penha violencia assedio maternidade 180">
                 <h3>Direitos da Mulher</h3>
                 <p>Conheça as leis de proteção, igualdade de oportunidades e combate à violência contra a mulher.</p>
                 <a href="guia-mulher.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card">
+            <div class="card" id="card-direito" data-tags="familia pensao guarda casamento filhos idoso eca">
                 <h3>Direitos da Família</h3>
                 <p>Entenda as garantias legais sobre guarda, pensão alimentícia, convivência e proteção familiar..</p>
                 <a href="guia-familia.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card">
+            <div class="card" id="card-direito" data-tags="humanos cidadania racismo acessibilidade documentos dique 100">
                 <h3>Direitos Humanos e Cidadania</h3>
                 <p>Saiba quais são seus direitos fundamentais, o acesso a documentos e os canais de defesa contra discriminação.</p>
                 <a href="guia-cidadania.html" class="botao-link">Acessar guia</a>
             </div>
 
         </div>
+        <p id="nao-encontrado" class="hidden text-center text-cor-texto mt-6 font-semibold">
+            Nenhum guia encontrado para esse termo.
+        </p>
     </section>
 
 <section id="ajuda" class="max-w-5xl mx-auto my-12 px-4">
@@ -163,5 +166,6 @@
 <footer class="bg-azul-escuro text-white text-center py-4 mt-12">
     <p>Direitos em Dia - Projeto universitário para a ODS 16.</p>
 </footer>
+<script src="./js/pesquisa.js"></script>
 </body>
 </html>
