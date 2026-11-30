@@ -8,6 +8,7 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-600: oklch(44.6% 0.03 256.802);
     --color-gray-700: oklch(37.3% 0.034 259.733);
     --color-white: #fff;
@@ -223,6 +224,9 @@
   .mb-8 {
     margin-bottom: calc(var(--spacing) * 8);
   }
+  .ml-1 {
+    margin-left: var(--spacing);
+  }
   .block {
     display: block;
   }
@@ -238,20 +242,11 @@
   .inline-block {
     display: inline-block;
   }
-  .table {
-    display: table;
-  }
   .max-w-4xl {
     max-width: var(--container-4xl);
   }
   .max-w-5xl {
     max-width: var(--container-5xl);
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .list-inside {
     list-style-position: inside;
@@ -265,19 +260,11 @@
   .flex-col {
     flex-direction: column;
   }
-  .flex-wrap {
-    flex-wrap: wrap;
-  }
   .justify-between {
     justify-content: space-between;
   }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
-  }
-  :where(.space-y-1 > :not(:last-child)) {
-    --tw-space-y-reverse: 0;
-    margin-block-start: calc(var(--spacing) * var(--tw-space-y-reverse));
-    margin-block-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)));
   }
   :where(.space-y-1\.5 > :not(:last-child)) {
     --tw-space-y-reverse: 0;
@@ -299,6 +286,9 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-gray-300 {
+    border-color: var(--color-gray-300);
+  }
   .bg-azul-escuro {
     background-color: var(--color-azul-escuro);
   }
@@ -308,20 +298,26 @@
   .p-4 {
     padding: calc(var(--spacing) * 4);
   }
+  .px-2\.5 {
+    padding-inline: calc(var(--spacing) * 2.5);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
   }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
-  }
-  .py-6 {
-    padding-block: calc(var(--spacing) * 6);
   }
   .py-14 {
     padding-block: calc(var(--spacing) * 14);
@@ -381,16 +377,9 @@
   .text-white {
     color: var(--color-white);
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .transition-colors {
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
@@ -400,6 +389,9 @@
   @media (hover: hover) {
     .hover\:bg-azul-hover:hover {
       background-color: var(--color-azul-hover);
+    }
+    .hover\:bg-azul-medio:hover {
+      background-color: var(--color-azul-medio);
     }
   }
   @media (width >= 40rem) {
@@ -434,6 +426,48 @@
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+@layer utilities {
+  html.alto-contraste, html.alto-contraste body, html.alto-contraste main, html.alto-contraste section {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+  }
+  html.alto-contraste header, html.alto-contraste footer, html.alto-contraste .hero {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border-color: #ffff00 !important;
+  }
+  html.alto-contraste header button:hover, html.alto-contraste header nav a:hover {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+  }
+  html.alto-contraste .card, html.alto-contraste .bg-white, html.alto-contraste article {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffff00 !important;
+  }
+  html.alto-contraste h1, html.alto-contraste h2, html.alto-contraste h3, html.alto-contraste p, html.alto-contraste li, html.alto-contraste span, html.alto-contraste label {
+    color: #ffffff !important;
+  }
+  html.alto-contraste a, html.alto-contraste button {
+    outline-color: #ffff00;
+  }
+  html.alto-contraste .search-box input, html.alto-contraste input[type='text'], html.alto-contraste input[type='search'], html.alto-contraste textarea {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+    border: 1px solid #ffff00 !important;
+  }
+  html.alto-contraste .search-box input::placeholder, html.alto-contraste input::placeholder, html.alto-contraste textarea::placeholder {
+    color: #e5e7eb !important;
+    opacity: 1;
+  }
+  html.alto-contraste .btn-link, html.alto-contraste .botao-link, html.alto-contraste .search-box button {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
   }
 }
 body {
@@ -474,11 +508,6 @@ header nav a {
   font-weight: var(--font-weight-bold);
   color: var(--color-white);
   text-decoration-line: none;
-  &:hover {
-    @media (hover: hover) {
-      color: var(--color-azul-hover);
-    }
-  }
 }
 .hero {
   background-color: var(--color-azul-medio);
@@ -615,10 +644,12 @@ header nav a {
   display: inline-block;
   width: 100%;
   border-radius: 0.25rem;
+  background-color: var(--color-azul-medio);
   padding-block: calc(var(--spacing) * 2.5);
+  text-align: center;
   --tw-font-weight: var(--font-weight-bold);
   font-weight: var(--font-weight-bold);
-  color: var(--color-cor-texto);
+  color: var(--color-white);
   text-decoration-line: none;
   transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
   transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -636,6 +667,9 @@ header nav a {
   @media (width >= 40rem) {
     width: auto;
   }
+}
+.botao-link footer {
+  color: var(--color-white);
 }
 @property --tw-space-y-reverse {
   syntax: "*";
@@ -720,11 +754,6 @@ header nav a {
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -746,7 +775,6 @@ header nav a {
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
     }
   }
 }

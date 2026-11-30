@@ -8,15 +8,31 @@
 </head>
 <body>
     <header>
-        <div class="logo font-bold text-xl">
-            ⚖️ Direitos em Dia
-        </div>
+        <div class="logo">⚖️ Direitos em Dia</div>
         <nav>
-            <a href="index.html">Início</a>
-            <a href="index.html#direitos">Conheça Seus Direitos</a>
-            <a href="index.html#ajuda">Onde Buscar Ajuda</a>
+            <button type="button" id="botao-dim-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Diminuir tamanho da fonte">
+                A-
+            </button>
+
+            <button type="button" id="botao-reset-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Tamanho padrão da fonte">
+                A
+            </button>
+
+            <button type="button" id="botao-aum-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Aumentar tamanho da fonte">
+                A+
+            </button>
+
+            <button type="button" id="botao-alto-contraste" class="px-3 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-semibold ml-1" aria-pressed="false">
+                Alto contraste
+            </button>
+
+            <p class="px-3 py-1 ml-1 text-white font-bold">|</p>
+
+            <a href="index.html#inicio" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Início</a>
+            <a href="index.html#direitos" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Conheça seus Direitos</a>
+            <a href="index.html#ajuda" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Onde buscar Ajuda</a>
         </nav>
-    </header>  
+    </header> 
     
     <main class="max-w-4xl mx-auto my-8 p-4">
         <div class="mb-6">
@@ -48,7 +64,7 @@
         </section>
 
         <div class="mt-6">
-            <a href="index.html" class="inline-block bg-azul-escuro text-white px-6 py-2 sm:w-auto rounded font-bold hover:bg-azul-hover transition-colors">
+            <a href="index.html" class="botao-link inline-block bg-azul-escuro text-white px-6 py-2 sm:w-auto rounded font-bold hover:bg-azul-hover transition-colors">
                 Voltar para a Página Inicial
             </a>
         </div>
@@ -57,5 +73,6 @@
     <footer class="bg-azul-escuro text-white text-center py-4 mt-12">
         <p>Direitos em Dia - Projeto universitário para a ODS 16.</p>
     </footer>
+    <script src="./js/acessibilidade.js"></script>
 </body>
 </html>

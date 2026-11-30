@@ -10,9 +10,27 @@
     <header>
         <div class="logo">⚖️ Direitos em Dia</div>
         <nav>
-            <a href="#inicio">Início</a>
-            <a href="#direitos">Conheça seus Direitos</a>
-            <a href="#ajuda">Onde buscar Ajuda</a>
+            <button type="button" id="botao-dim-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Diminuir tamanho da fonte">
+                A-
+            </button>
+
+            <button type="button" id="botao-reset-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Tamanho padrão da fonte">
+                A
+            </button>
+
+            <button type="button" id="botao-aum-fonte" class="px-2.5 py-1 rounded border border-gray-300 hover:bg-azul-medio font-bold" aria-label="Aumentar tamanho da fonte">
+                A+
+            </button>
+
+            <button type="button" id="botao-alto-contraste" class="px-3 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-semibold ml-1" aria-pressed="false">
+                Alto contraste
+            </button>
+
+            <p class="px-3 py-1 ml-1 text-white font-bold">|</p>
+
+            <a href="#inicio" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Início</a>
+            <a href="#direitos" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Conheça seus Direitos</a>
+            <a href="#ajuda" class="px-2.5 py-1 rounded border border-gray-300 text-white hover:bg-azul-medio font-bold ml-1">Onde buscar Ajuda</a>
         </nav>
     </header>
     <main>
@@ -27,9 +45,10 @@
     </main>
     <section id="direitos" class="container_c_guias">
         <div class="max-w-5xl mx-auto py-14 px-4 text-center">
-            <h2 class="text-2xl font-bold text-azul-escuro">Conheça seus Direitos</h2>
+            <h2 class="text-2xl md:text-3xl font-bold text-azul-escuro">Conheça seus Direitos</h2>
+            <p class="text-cor-texto mt-1">Venha conhecer diversos guias sobre os direitos mais comuns presentes no seu dia a dia!</p>
         </div>
-        <div id="lista-direitos" class="grid-cards py-6">
+        <div id="lista-direitos" class="grid-cards py-1">
             <div class="card card-direito" data-tags="trabalho trabalhista salario ferias fgts clt emprego demissao">
                 <h3>Direitos Trabalhistas</h3>
                 <p>Saiba sobre a carteira assinada, férias, rescisão e sobre o FGTS.</p>
@@ -56,11 +75,11 @@
 
             <div class="card card-direito" data-tags="familia pensao guarda casamento filhos idoso eca">
                 <h3>Direitos da Família</h3>
-                <p>Entenda as garantias legais sobre guarda, pensão alimentícia, convivência e proteção familiar..</p>
+                <p>Entenda as garantias legais sobre guarda, pensão alimentícia, convivência e proteção familiar.</p>
                 <a href="guia-familia.html" class="botao-link">Acessar guia</a>
             </div>
 
-            <div class="card card-direito" data-tags="humanos cidadania racismo acessibilidade documentos dique 100">
+            <div class="card card-direito" data-tags="humanos cidadania racismo acessibilidade documentos disque 100">
                 <h3>Direitos Humanos e Cidadania</h3>
                 <p>Saiba quais são seus direitos fundamentais, o acesso a documentos e os canais de defesa contra discriminação.</p>
                 <a href="guia-cidadania.html" class="botao-link">Acessar guia</a>
@@ -167,5 +186,6 @@
     <p>Direitos em Dia - Projeto universitário para a ODS 16.</p>
 </footer>
 <script src="./js/pesquisa.js"></script>
+<script src="./js/acessibilidade.js"></script>
 </body>
 </html>
